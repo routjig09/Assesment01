@@ -1,4 +1,4 @@
-# Python Assessment
+# Python Assessment 1
 
 - `books.py`: fetches books from Open Library, saves them in SQLite and displays them
 - `scores.py`: fetches scores from a local mock API and draws a bar chart
